@@ -1,3 +1,4 @@
+# OS generated files
 # Python cache and compiled files
 __pycache__/
 *.py[cod]
@@ -78,6 +79,18 @@ test-results/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
 desktop.ini
 
 # Logs and temporary files
